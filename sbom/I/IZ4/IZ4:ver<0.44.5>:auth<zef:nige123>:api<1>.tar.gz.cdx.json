@@ -1,0 +1,292 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-02T11:23:54+00:00",
+    "lifecycles": [
+      {
+        "phase": "pre-build"
+      }
+    ],
+    "authors": [
+      {
+        "bom-ref": "NigelHamilton",
+        "name": "Nigel Hamilton"
+      }
+    ],
+    "component": {
+      "type": "library",
+      "mime-type": "text/plain",
+      "bom-ref": "pkg:raku/zef:nige123/IZ4@0.44.5:1",
+      "authors": [
+        {
+          "bom-ref": "NigelHamilton",
+          "name": "Nigel Hamilton"
+        }
+      ],
+      "publisher": "zef",
+      "group": "zef:nige123",
+      "name": "IZ4",
+      "version": "0.44.5",
+      "description": "iz4: IZ4 means Is For - find the few invariants your software must never accidentally lose",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "74af2fae22d983f62e65d735a0a81c6c"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "a197685035b8b1f58f55576142ff61796f1d9186"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "721083e63e0aa92fc0ab82391ccf72aa4f9ccfa817b1ff25535a3c86ab679db1"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "8658fae607e4cb2f1e6f7088d33c7d31ba8c05f8005b8e0aeefee55025e9183c5e599c8b977bd61b0d09335e489cfe33"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "39e90ce4a904c38c8a4742cad31533dbce31642b8887a80a9a7fd706962c5181acf20c9fa6c364c90b41a962903e025a873301ad4f65b19646c8231e644d681f"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "acknowledgement": "declared",
+            "url": "https://spdx.org/licenses/Apache-2.0.json"
+          }
+        }
+      ],
+      "purl": "pkg:raku/zef:nige123/IZ4@0.44.5:1",
+      "externalReferences": [
+        {
+          "url": "https://github.com/nige123/cli.iz4.you",
+          "type": "distribution"
+        },
+        {
+          "url": "https://raku.land/zef:nige123/IZ4?v=0.44.5",
+          "type": "documentation"
+        },
+        {
+          "url": "https://github.com/nige123/cli.iz4.you/issues",
+          "type": "issue-tracker"
+        },
+        {
+          "url": "https://spdx.org/licenses/Apache-2.0.json",
+          "type": "license"
+        },
+        {
+          "url": "https://github.com/nige123/cli.iz4.you/archive/refs/tags/0.44.5.zip",
+          "type": "source-distribution"
+        }
+      ],
+      "tags": [
+        "cli",
+        "intent",
+        "invariants",
+        "agents",
+        "documentation",
+        "iz4"
+      ]
+    },
+    "licenses": [
+      {
+        "license": {
+          "id": "Apache-2.0",
+          "acknowledgement": "declared",
+          "url": "https://spdx.org/licenses/Apache-2.0.json"
+        }
+      }
+    ],
+    "tools": {
+      "components": [
+        {
+          "type": "library",
+          "mime-type": "text/plain",
+          "bom-ref": "pkg:raku/zef:lizmat/SBOM::Raku@0.0.14",
+          "authors": [
+            {
+              "bom-ref": "ElizabethMattijsen",
+              "name": "Elizabeth Mattijsen"
+            }
+          ],
+          "publisher": "zef",
+          "group": "zef:lizmat",
+          "name": "SBOM::Raku",
+          "version": "0.0.14",
+          "description": "Raku specific SBOM functionality",
+          "scope": "required",
+          "licenses": [
+            {
+              "license": {
+                "id": "Artistic-2.0",
+                "acknowledgement": "declared",
+                "url": "https://spdx.org/licenses/Artistic-2.0.json"
+              }
+            }
+          ],
+          "purl": "pkg:raku/zef:lizmat/SBOM::Raku@0.0.14",
+          "externalReferences": [
+            {
+              "url": "https://codeberg.org/lizmat/SBOM-Raku",
+              "type": "distribution"
+            },
+            {
+              "url": "https://raku.land/zef:lizmat/SBOM::Raku?v=0.0.14",
+              "type": "documentation"
+            },
+            {
+              "url": "https://codeberg.org/lizmat/SBOM-Raku/issues",
+              "type": "issue-tracker"
+            },
+            {
+              "url": "https://spdx.org/licenses/Artistic-2.0.json",
+              "type": "license"
+            },
+            {
+              "url": "mailto:liz@raku.rocks",
+              "type": "support"
+            }
+          ],
+          "tags": [
+            "SBOM",
+            "RAKU",
+            "META"
+          ]
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "platform",
+      "bom-ref": "Rakudo",
+      "authors": [
+        {
+          "bom-ref": "RakudoCoreDevelopers",
+          "name": "Rakudo Core Developers"
+        }
+      ],
+      "publisher": "Rakudo Core Developers",
+      "group": "Rakudo Core Developers",
+      "name": "Rakudo",
+      "version": "2026.11",
+      "description": "The Rakudo™ Compiler implementing the Raku® Programming Language",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Artistic-2.0",
+            "acknowledgement": "declared",
+            "url": "https://spdx.org/licenses/Artistic-2.0.json"
+          }
+        }
+      ],
+      "copyright": "© 2006 - 2026 Yet Another Society",
+      "externalReferences": [
+        {
+          "url": "https://github.com/rakudo/rakudo",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/rakudo/rakudo/issues",
+          "type": "issue-tracker"
+        },
+        {
+          "url": "https://github.com/rakudo/rakudo/archive/2026.11.zip",
+          "type": "source-distribution"
+        },
+        {
+          "url": "irc://libera.chat/raku",
+          "type": "chat"
+        }
+      ]
+    },
+    {
+      "type": "platform",
+      "bom-ref": "moar",
+      "authors": [
+        {
+          "bom-ref": "TheMoarVMTeam",
+          "name": "The MoarVM Team"
+        }
+      ],
+      "publisher": "The MoarVM Team",
+      "group": "The MoarVM Team",
+      "name": "Moar",
+      "version": "2026.11",
+      "description": "Short for \"Metamodel On A Runtime\", MoarVM is a modern virtual machine built for the Rakudo compiler and the NQP Compiler Toolchain.",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Artistic-2.0",
+            "acknowledgement": "declared",
+            "url": "https://spdx.org/licenses/Artistic-2.0.json"
+          }
+        }
+      ],
+      "copyright": "© 2012 - 2026 Jonathan Worthington",
+      "externalReferences": [
+        {
+          "url": "https://github.com/MoarVM/MoarVM",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/MoarVM/MoarVM/issues",
+          "type": "issue-tracker"
+        },
+        {
+          "url": "irc://libera.chat/moarvm",
+          "type": "chat"
+        },
+        {
+          "url": "https://github.com/MoarVM/MoarVM.git/archive/refs/tags/2026.11.zip",
+          "type": "source-distribution"
+        }
+      ]
+    }
+  ],
+  "externalReferences": [
+    {
+      "url": "https://github.com/nige123/cli.iz4.you",
+      "type": "distribution"
+    },
+    {
+      "url": "https://raku.land/zef:nige123/IZ4?v=0.44.5",
+      "type": "documentation"
+    },
+    {
+      "url": "https://github.com/nige123/cli.iz4.you/issues",
+      "type": "issue-tracker"
+    },
+    {
+      "url": "https://spdx.org/licenses/Apache-2.0.json",
+      "type": "license"
+    },
+    {
+      "url": "https://github.com/nige123/cli.iz4.you/archive/refs/tags/0.44.5.zip",
+      "type": "source-distribution"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "Rakudo",
+      "dependsOn": [
+        "moar"
+      ]
+    },
+    {
+      "ref": "pkg:raku/zef:lizmat/SBOM::Raku@0.0.14",
+      "dependsOn": [
+        "Rakudo"
+      ]
+    }
+  ]
+}
