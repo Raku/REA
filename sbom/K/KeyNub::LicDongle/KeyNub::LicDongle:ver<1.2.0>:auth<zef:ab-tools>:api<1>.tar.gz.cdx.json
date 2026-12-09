@@ -1,0 +1,292 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-09T11:35:47+00:00",
+    "lifecycles": [
+      {
+        "phase": "pre-build"
+      }
+    ],
+    "authors": [
+      {
+        "bom-ref": "KeyNub",
+        "name": "KeyNub"
+      }
+    ],
+    "component": {
+      "type": "library",
+      "mime-type": "text/plain",
+      "bom-ref": "pkg:raku/zef:ab-tools/KeyNub::LicDongle@1.2.0:1",
+      "authors": [
+        {
+          "bom-ref": "KeyNub",
+          "name": "KeyNub"
+        }
+      ],
+      "publisher": "zef",
+      "group": "zef:ab-tools",
+      "name": "KeyNub::LicDongle",
+      "version": "1.2.0",
+      "description": "KeyNub License Dongle: verify that a dongle is genuine, read and write its license records, use its hardware counters and encrypt data only a dongle can decrypt",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "074f496812fee41029d3dcef6d177a16"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "ec8e5f8e082e584269b9c48fa93a5f099e7ab41f"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "e30829dddd8208e6bf0f08b67c5ac87f86fffbea7988804874df86171a07b703"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "ddc803042cc600ed3d0eb0f54a7a8f73ddbfa61a1065c29d6f75c780da36ebfc5c3bf55f5a33f554dd26e78fe33f971c"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "7069031adcd924fd426b334acd7483a0e1df987c8eb80aab42093f7eba2abf0905c29cb05483ea0fc9a0e30b8e6621a9368aded128589ff5b12bc8df78d01074"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "acknowledgement": "declared",
+            "url": "https://spdx.org/licenses/Apache-2.0.json"
+          }
+        }
+      ],
+      "purl": "pkg:raku/zef:ab-tools/KeyNub::LicDongle@1.2.0:1",
+      "externalReferences": [
+        {
+          "url": "https://github.com/AB-KeyNub/KeyNub-SDK",
+          "type": "distribution"
+        },
+        {
+          "url": "https://raku.land/zef:ab-tools/KeyNub::LicDongle?v=1.2.0",
+          "type": "documentation"
+        },
+        {
+          "url": "https://github.com/AB-KeyNub/KeyNub-SDK/issues",
+          "type": "issue-tracker"
+        },
+        {
+          "url": "https://spdx.org/licenses/Apache-2.0.json",
+          "type": "license"
+        },
+        {
+          "url": "https://github.com/AB-KeyNub/KeyNub-SDK/archive/refs/tags/1.2.0.zip",
+          "type": "source-distribution"
+        }
+      ],
+      "tags": [
+        "licensing",
+        "dongle",
+        "copy-protection",
+        "hardware-key",
+        "nativecall",
+        "usb"
+      ]
+    },
+    "licenses": [
+      {
+        "license": {
+          "id": "Apache-2.0",
+          "acknowledgement": "declared",
+          "url": "https://spdx.org/licenses/Apache-2.0.json"
+        }
+      }
+    ],
+    "tools": {
+      "components": [
+        {
+          "type": "library",
+          "mime-type": "text/plain",
+          "bom-ref": "pkg:raku/zef:lizmat/SBOM::Raku@0.0.14",
+          "authors": [
+            {
+              "bom-ref": "ElizabethMattijsen",
+              "name": "Elizabeth Mattijsen"
+            }
+          ],
+          "publisher": "zef",
+          "group": "zef:lizmat",
+          "name": "SBOM::Raku",
+          "version": "0.0.14",
+          "description": "Raku specific SBOM functionality",
+          "scope": "required",
+          "licenses": [
+            {
+              "license": {
+                "id": "Artistic-2.0",
+                "acknowledgement": "declared",
+                "url": "https://spdx.org/licenses/Artistic-2.0.json"
+              }
+            }
+          ],
+          "purl": "pkg:raku/zef:lizmat/SBOM::Raku@0.0.14",
+          "externalReferences": [
+            {
+              "url": "https://codeberg.org/lizmat/SBOM-Raku",
+              "type": "distribution"
+            },
+            {
+              "url": "https://raku.land/zef:lizmat/SBOM::Raku?v=0.0.14",
+              "type": "documentation"
+            },
+            {
+              "url": "https://codeberg.org/lizmat/SBOM-Raku/issues",
+              "type": "issue-tracker"
+            },
+            {
+              "url": "https://spdx.org/licenses/Artistic-2.0.json",
+              "type": "license"
+            },
+            {
+              "url": "mailto:liz@raku.rocks",
+              "type": "support"
+            }
+          ],
+          "tags": [
+            "SBOM",
+            "RAKU",
+            "META"
+          ]
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "platform",
+      "bom-ref": "Rakudo",
+      "authors": [
+        {
+          "bom-ref": "RakudoCoreDevelopers",
+          "name": "Rakudo Core Developers"
+        }
+      ],
+      "publisher": "Rakudo Core Developers",
+      "group": "Rakudo Core Developers",
+      "name": "Rakudo",
+      "version": "2026.11",
+      "description": "The Rakudo™ Compiler implementing the Raku® Programming Language",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Artistic-2.0",
+            "acknowledgement": "declared",
+            "url": "https://spdx.org/licenses/Artistic-2.0.json"
+          }
+        }
+      ],
+      "copyright": "© 2006 - 2026 Yet Another Society",
+      "externalReferences": [
+        {
+          "url": "https://github.com/rakudo/rakudo",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/rakudo/rakudo/issues",
+          "type": "issue-tracker"
+        },
+        {
+          "url": "https://github.com/rakudo/rakudo/archive/2026.11.zip",
+          "type": "source-distribution"
+        },
+        {
+          "url": "irc://libera.chat/raku",
+          "type": "chat"
+        }
+      ]
+    },
+    {
+      "type": "platform",
+      "bom-ref": "moar",
+      "authors": [
+        {
+          "bom-ref": "TheMoarVMTeam",
+          "name": "The MoarVM Team"
+        }
+      ],
+      "publisher": "The MoarVM Team",
+      "group": "The MoarVM Team",
+      "name": "Moar",
+      "version": "2026.11",
+      "description": "Short for \"Metamodel On A Runtime\", MoarVM is a modern virtual machine built for the Rakudo compiler and the NQP Compiler Toolchain.",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Artistic-2.0",
+            "acknowledgement": "declared",
+            "url": "https://spdx.org/licenses/Artistic-2.0.json"
+          }
+        }
+      ],
+      "copyright": "© 2012 - 2026 Jonathan Worthington",
+      "externalReferences": [
+        {
+          "url": "https://github.com/MoarVM/MoarVM",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/MoarVM/MoarVM/issues",
+          "type": "issue-tracker"
+        },
+        {
+          "url": "irc://libera.chat/moarvm",
+          "type": "chat"
+        },
+        {
+          "url": "https://github.com/MoarVM/MoarVM.git/archive/refs/tags/2026.11.zip",
+          "type": "source-distribution"
+        }
+      ]
+    }
+  ],
+  "externalReferences": [
+    {
+      "url": "https://github.com/AB-KeyNub/KeyNub-SDK",
+      "type": "distribution"
+    },
+    {
+      "url": "https://raku.land/zef:ab-tools/KeyNub::LicDongle?v=1.2.0",
+      "type": "documentation"
+    },
+    {
+      "url": "https://github.com/AB-KeyNub/KeyNub-SDK/issues",
+      "type": "issue-tracker"
+    },
+    {
+      "url": "https://spdx.org/licenses/Apache-2.0.json",
+      "type": "license"
+    },
+    {
+      "url": "https://github.com/AB-KeyNub/KeyNub-SDK/archive/refs/tags/1.2.0.zip",
+      "type": "source-distribution"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "Rakudo",
+      "dependsOn": [
+        "moar"
+      ]
+    },
+    {
+      "ref": "pkg:raku/zef:lizmat/SBOM::Raku@0.0.14",
+      "dependsOn": [
+        "Rakudo"
+      ]
+    }
+  ]
+}
