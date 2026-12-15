@@ -1,0 +1,294 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-15T19:56:05+00:00",
+    "lifecycles": [
+      {
+        "phase": "pre-build"
+      }
+    ],
+    "authors": [
+      {
+        "bom-ref": "AISaaSCompassinfoaisaascompasscom",
+        "name": "AI SaaS Compass",
+        "email": "info@aisaascompass.com"
+      }
+    ],
+    "component": {
+      "type": "library",
+      "mime-type": "text/plain",
+      "bom-ref": "pkg:raku/zef:aisaascompass/SaaS::TCO::Benchmark@1.0.0:1",
+      "authors": [
+        {
+          "bom-ref": "AISaaSCompassinfoaisaascompasscom",
+          "name": "AI SaaS Compass",
+          "email": "info@aisaascompass.com"
+        }
+      ],
+      "publisher": "zef",
+      "group": "zef:aisaascompass",
+      "name": "SaaS::TCO::Benchmark",
+      "version": "1.0.0",
+      "description": "Deterministic 36-month TCO and AI credit burn benchmarking library for AI app builders and automation suites.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "06ef247bcdb6371d348ef85646cc2e1f"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "a366fab83ec51fe27a6c87726b5f55b64029d7ee"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "fadb997e8f9425e085d01d6e08f08b5359e563c05d9bf484a935e1e3039a0bf9"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "3ae366093b1cfe39096da21cf498a1b9e7d10c02b359e07a2618d190429d11156695c418d576ef0a8031110147b96b49"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "87ea1adc1ab3e4400efb18679e45f515e2841495f1f0fb711b6baaee9da3071eff5449ed0f367be864ca4390ce8e2fd56c1a3e648325f3603ef6dec59ad71933"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared",
+            "url": "https://spdx.org/licenses/MIT.json"
+          }
+        }
+      ],
+      "purl": "pkg:raku/zef:aisaascompass/SaaS::TCO::Benchmark@1.0.0:1",
+      "externalReferences": [
+        {
+          "url": "https://aisaascompass.com/articles/v0-by-vercel-vs-bolt-new-vs-lovable/",
+          "type": "distribution"
+        },
+        {
+          "url": "https://raku.land/zef:aisaascompass/SaaS::TCO::Benchmark?v=1.0.0",
+          "type": "documentation"
+        },
+        {
+          "url": "https://aisaascompass.com/articles/n8n-vs-make-vs-zapier-ai-agents/",
+          "type": "issue-tracker"
+        },
+        {
+          "url": "https://spdx.org/licenses/MIT.json",
+          "type": "license"
+        },
+        {
+          "url": "mailto:info@aisaascompass.com",
+          "type": "support"
+        }
+      ],
+      "tags": [
+        "saas",
+        "tco",
+        "benchmark",
+        "ai",
+        "automation",
+        "pricing"
+      ]
+    },
+    "licenses": [
+      {
+        "license": {
+          "id": "MIT",
+          "acknowledgement": "declared",
+          "url": "https://spdx.org/licenses/MIT.json"
+        }
+      }
+    ],
+    "tools": {
+      "components": [
+        {
+          "type": "library",
+          "mime-type": "text/plain",
+          "bom-ref": "pkg:raku/zef:lizmat/SBOM::Raku@0.0.14",
+          "authors": [
+            {
+              "bom-ref": "ElizabethMattijsen",
+              "name": "Elizabeth Mattijsen"
+            }
+          ],
+          "publisher": "zef",
+          "group": "zef:lizmat",
+          "name": "SBOM::Raku",
+          "version": "0.0.14",
+          "description": "Raku specific SBOM functionality",
+          "scope": "required",
+          "licenses": [
+            {
+              "license": {
+                "id": "Artistic-2.0",
+                "acknowledgement": "declared",
+                "url": "https://spdx.org/licenses/Artistic-2.0.json"
+              }
+            }
+          ],
+          "purl": "pkg:raku/zef:lizmat/SBOM::Raku@0.0.14",
+          "externalReferences": [
+            {
+              "url": "https://codeberg.org/lizmat/SBOM-Raku",
+              "type": "distribution"
+            },
+            {
+              "url": "https://raku.land/zef:lizmat/SBOM::Raku?v=0.0.14",
+              "type": "documentation"
+            },
+            {
+              "url": "https://codeberg.org/lizmat/SBOM-Raku/issues",
+              "type": "issue-tracker"
+            },
+            {
+              "url": "https://spdx.org/licenses/Artistic-2.0.json",
+              "type": "license"
+            },
+            {
+              "url": "mailto:liz@raku.rocks",
+              "type": "support"
+            }
+          ],
+          "tags": [
+            "SBOM",
+            "RAKU",
+            "META"
+          ]
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "platform",
+      "bom-ref": "Rakudo",
+      "authors": [
+        {
+          "bom-ref": "RakudoCoreDevelopers",
+          "name": "Rakudo Core Developers"
+        }
+      ],
+      "publisher": "Rakudo Core Developers",
+      "group": "Rakudo Core Developers",
+      "name": "Rakudo",
+      "version": "2026.11",
+      "description": "The Rakudo™ Compiler implementing the Raku® Programming Language",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Artistic-2.0",
+            "acknowledgement": "declared",
+            "url": "https://spdx.org/licenses/Artistic-2.0.json"
+          }
+        }
+      ],
+      "copyright": "© 2006 - 2026 Yet Another Society",
+      "externalReferences": [
+        {
+          "url": "https://github.com/rakudo/rakudo",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/rakudo/rakudo/issues",
+          "type": "issue-tracker"
+        },
+        {
+          "url": "https://github.com/rakudo/rakudo/archive/2026.11.zip",
+          "type": "source-distribution"
+        },
+        {
+          "url": "irc://libera.chat/raku",
+          "type": "chat"
+        }
+      ]
+    },
+    {
+      "type": "platform",
+      "bom-ref": "moar",
+      "authors": [
+        {
+          "bom-ref": "TheMoarVMTeam",
+          "name": "The MoarVM Team"
+        }
+      ],
+      "publisher": "The MoarVM Team",
+      "group": "The MoarVM Team",
+      "name": "Moar",
+      "version": "2026.11",
+      "description": "Short for \"Metamodel On A Runtime\", MoarVM is a modern virtual machine built for the Rakudo compiler and the NQP Compiler Toolchain.",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Artistic-2.0",
+            "acknowledgement": "declared",
+            "url": "https://spdx.org/licenses/Artistic-2.0.json"
+          }
+        }
+      ],
+      "copyright": "© 2012 - 2026 Jonathan Worthington",
+      "externalReferences": [
+        {
+          "url": "https://github.com/MoarVM/MoarVM",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/MoarVM/MoarVM/issues",
+          "type": "issue-tracker"
+        },
+        {
+          "url": "irc://libera.chat/moarvm",
+          "type": "chat"
+        },
+        {
+          "url": "https://github.com/MoarVM/MoarVM.git/archive/refs/tags/2026.11.zip",
+          "type": "source-distribution"
+        }
+      ]
+    }
+  ],
+  "externalReferences": [
+    {
+      "url": "https://aisaascompass.com/articles/v0-by-vercel-vs-bolt-new-vs-lovable/",
+      "type": "distribution"
+    },
+    {
+      "url": "https://raku.land/zef:aisaascompass/SaaS::TCO::Benchmark?v=1.0.0",
+      "type": "documentation"
+    },
+    {
+      "url": "https://aisaascompass.com/articles/n8n-vs-make-vs-zapier-ai-agents/",
+      "type": "issue-tracker"
+    },
+    {
+      "url": "https://spdx.org/licenses/MIT.json",
+      "type": "license"
+    },
+    {
+      "url": "mailto:info@aisaascompass.com",
+      "type": "support"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "Rakudo",
+      "dependsOn": [
+        "moar"
+      ]
+    },
+    {
+      "ref": "pkg:raku/zef:lizmat/SBOM::Raku@0.0.14",
+      "dependsOn": [
+        "Rakudo"
+      ]
+    }
+  ]
+}
