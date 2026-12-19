@@ -1,0 +1,275 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-19T21:50:17+00:00",
+    "lifecycles": [
+      {
+        "phase": "pre-build"
+      }
+    ],
+    "authors": [
+      {
+        "bom-ref": "BrianDuggan",
+        "name": "Brian Duggan"
+      }
+    ],
+    "component": {
+      "type": "library",
+      "mime-type": "text/plain",
+      "bom-ref": "pkg:raku/zef:bduggan/Log::Async@0.0.18",
+      "authors": [
+        {
+          "bom-ref": "BrianDuggan",
+          "name": "Brian Duggan"
+        }
+      ],
+      "publisher": "zef",
+      "group": "zef:bduggan",
+      "name": "Log::Async",
+      "version": "0.0.18",
+      "description": "Asynchronous logging with supplies and taps",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "90716cf5ec45064442f5253801189c54"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "e431b4e4a4588902de253401086b8c6162bcec45"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "c5cc2a07e66d09beee12ed5251732840ab461f928dfbff15b27173d09b0425da"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "f6fb0fe3236316a3e27148d37cfdb4b4153bb59f654d0857efbb6ff7d7cacbdd2d7b11fa471c1bb1387f07590ebaa59c"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "a5798533be4255b493ca6082ce9e4f2e5f545da8ae23ca486d12b019ee4eb31e632f6947dcc343ed58b8cd818d6f2d4e6f38a9ce9478bf7651f16a3fe36c8ffa"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Artistic-1.0-Perl",
+            "acknowledgement": "declared",
+            "url": "https://spdx.org/licenses/Artistic-1.0-Perl.json"
+          }
+        }
+      ],
+      "purl": "pkg:raku/zef:bduggan/Log::Async@0.0.18",
+      "externalReferences": [
+        {
+          "url": "git://github.com/bduggan/raku-log-async",
+          "type": "distribution"
+        },
+        {
+          "url": "https://raku.land/zef:bduggan/Log::Async?v=0.0.18",
+          "type": "documentation"
+        },
+        {
+          "url": "https://spdx.org/licenses/Artistic-1.0-Perl.json",
+          "type": "license"
+        }
+      ],
+      "tags": [
+        "log",
+        "logging",
+        "logger",
+        "async",
+        "asynchronous"
+      ]
+    },
+    "licenses": [
+      {
+        "license": {
+          "id": "Artistic-1.0-Perl",
+          "acknowledgement": "declared",
+          "url": "https://spdx.org/licenses/Artistic-1.0-Perl.json"
+        }
+      }
+    ],
+    "tools": {
+      "components": [
+        {
+          "type": "library",
+          "mime-type": "text/plain",
+          "bom-ref": "pkg:raku/zef:lizmat/SBOM::Raku@0.0.14",
+          "authors": [
+            {
+              "bom-ref": "ElizabethMattijsen",
+              "name": "Elizabeth Mattijsen"
+            }
+          ],
+          "publisher": "zef",
+          "group": "zef:lizmat",
+          "name": "SBOM::Raku",
+          "version": "0.0.14",
+          "description": "Raku specific SBOM functionality",
+          "scope": "required",
+          "licenses": [
+            {
+              "license": {
+                "id": "Artistic-2.0",
+                "acknowledgement": "declared",
+                "url": "https://spdx.org/licenses/Artistic-2.0.json"
+              }
+            }
+          ],
+          "purl": "pkg:raku/zef:lizmat/SBOM::Raku@0.0.14",
+          "externalReferences": [
+            {
+              "url": "https://codeberg.org/lizmat/SBOM-Raku",
+              "type": "distribution"
+            },
+            {
+              "url": "https://raku.land/zef:lizmat/SBOM::Raku?v=0.0.14",
+              "type": "documentation"
+            },
+            {
+              "url": "https://codeberg.org/lizmat/SBOM-Raku/issues",
+              "type": "issue-tracker"
+            },
+            {
+              "url": "https://spdx.org/licenses/Artistic-2.0.json",
+              "type": "license"
+            },
+            {
+              "url": "mailto:liz@raku.rocks",
+              "type": "support"
+            }
+          ],
+          "tags": [
+            "SBOM",
+            "RAKU",
+            "META"
+          ]
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "platform",
+      "bom-ref": "Rakudo",
+      "authors": [
+        {
+          "bom-ref": "RakudoCoreDevelopers",
+          "name": "Rakudo Core Developers"
+        }
+      ],
+      "publisher": "Rakudo Core Developers",
+      "group": "Rakudo Core Developers",
+      "name": "Rakudo",
+      "version": "2026.11",
+      "description": "The Rakudo™ Compiler implementing the Raku® Programming Language",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Artistic-2.0",
+            "acknowledgement": "declared",
+            "url": "https://spdx.org/licenses/Artistic-2.0.json"
+          }
+        }
+      ],
+      "copyright": "© 2006 - 2026 Yet Another Society",
+      "externalReferences": [
+        {
+          "url": "https://github.com/rakudo/rakudo",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/rakudo/rakudo/issues",
+          "type": "issue-tracker"
+        },
+        {
+          "url": "https://github.com/rakudo/rakudo/archive/2026.11.zip",
+          "type": "source-distribution"
+        },
+        {
+          "url": "irc://libera.chat/raku",
+          "type": "chat"
+        }
+      ]
+    },
+    {
+      "type": "platform",
+      "bom-ref": "moar",
+      "authors": [
+        {
+          "bom-ref": "TheMoarVMTeam",
+          "name": "The MoarVM Team"
+        }
+      ],
+      "publisher": "The MoarVM Team",
+      "group": "The MoarVM Team",
+      "name": "Moar",
+      "version": "2026.11",
+      "description": "Short for \"Metamodel On A Runtime\", MoarVM is a modern virtual machine built for the Rakudo compiler and the NQP Compiler Toolchain.",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Artistic-2.0",
+            "acknowledgement": "declared",
+            "url": "https://spdx.org/licenses/Artistic-2.0.json"
+          }
+        }
+      ],
+      "copyright": "© 2012 - 2026 Jonathan Worthington",
+      "externalReferences": [
+        {
+          "url": "https://github.com/MoarVM/MoarVM",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/MoarVM/MoarVM/issues",
+          "type": "issue-tracker"
+        },
+        {
+          "url": "irc://libera.chat/moarvm",
+          "type": "chat"
+        },
+        {
+          "url": "https://github.com/MoarVM/MoarVM.git/archive/refs/tags/2026.11.zip",
+          "type": "source-distribution"
+        }
+      ]
+    }
+  ],
+  "externalReferences": [
+    {
+      "url": "git://github.com/bduggan/raku-log-async",
+      "type": "distribution"
+    },
+    {
+      "url": "https://raku.land/zef:bduggan/Log::Async?v=0.0.18",
+      "type": "documentation"
+    },
+    {
+      "url": "https://spdx.org/licenses/Artistic-1.0-Perl.json",
+      "type": "license"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "Rakudo",
+      "dependsOn": [
+        "moar"
+      ]
+    },
+    {
+      "ref": "pkg:raku/zef:lizmat/SBOM::Raku@0.0.14",
+      "dependsOn": [
+        "Rakudo"
+      ]
+    }
+  ]
+}
