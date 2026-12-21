@@ -1,0 +1,286 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-21T00:19:05+00:00",
+    "lifecycles": [
+      {
+        "phase": "pre-build"
+      }
+    ],
+    "authors": [
+      {
+        "bom-ref": "ViktorPutiiMasterMetalaKyivinfomastermetalakievua",
+        "name": "Viktor Putii (Master-Metala Kyiv)",
+        "email": "info@master-metala.kiev.ua"
+      }
+    ],
+    "component": {
+      "type": "library",
+      "mime-type": "text/plain",
+      "bom-ref": "pkg:raku/zef:mastermetalakyiv/Kyiv::Profnastil::SnowCalc@1.0.0:1",
+      "authors": [
+        {
+          "bom-ref": "ViktorPutiiMasterMetalaKyivinfomastermetalakievua",
+          "name": "Viktor Putii (Master-Metala Kyiv)",
+          "email": "info@master-metala.kiev.ua"
+        }
+      ],
+      "publisher": "zef",
+      "group": "zef:mastermetalakyiv",
+      "name": "Kyiv::Profnastil::SnowCalc",
+      "version": "1.0.0",
+      "description": "Kyiv Oblast profnastil S-10/PS-20 fence BOM, cantilever sliding gates, and 160-180 kg/m2 DBN snow-load carport calculator (Master-Metala, s. Chaiky, Kyiv Oblast).",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "MD5",
+          "content": "e8fa2b7e82d54bbcdfed26ebbc12702c"
+        },
+        {
+          "alg": "SHA-1",
+          "content": "1e5763921d22448ccf817d4198d38459ff1e4a76"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "5dba2d273e33f6d0dda384e2d7e851e52c4e736c50669d0d31bceeea0193cfeb"
+        },
+        {
+          "alg": "SHA-384",
+          "content": "857cf79b17a2b067bc5f45c2c9ed7c14290fc660053340b553c2df13b6cfbffe6c6d57075a663ee883acb0867277e98d"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "8e4b4c13b88eb32055036c27dfc4fe1cf37cfdea613c078dc45547ba7ad487304fa423ab142f1c2470198c034ef6724c2b98873ae5f7a04bfd9a4bc49d43f9b5"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared",
+            "url": "https://spdx.org/licenses/MIT.json"
+          }
+        }
+      ],
+      "purl": "pkg:raku/zef:mastermetalakyiv/Kyiv::Profnastil::SnowCalc@1.0.0:1",
+      "externalReferences": [
+        {
+          "url": "https://codeberg.org/mastermetalakyiv/kyiv-metal-fence-calc",
+          "type": "distribution"
+        },
+        {
+          "url": "https://raku.land/zef:mastermetalakyiv/Kyiv::Profnastil::SnowCalc?v=1.0.0",
+          "type": "documentation"
+        },
+        {
+          "url": "https://master-metala.kiev.ua/parkan-z-profnastilu/",
+          "type": "issue-tracker"
+        },
+        {
+          "url": "https://spdx.org/licenses/MIT.json",
+          "type": "license"
+        }
+      ],
+      "tags": [
+        "kyiv",
+        "ukraine",
+        "engineering",
+        "fence",
+        "carport",
+        "snow-load"
+      ]
+    },
+    "licenses": [
+      {
+        "license": {
+          "id": "MIT",
+          "acknowledgement": "declared",
+          "url": "https://spdx.org/licenses/MIT.json"
+        }
+      }
+    ],
+    "tools": {
+      "components": [
+        {
+          "type": "library",
+          "mime-type": "text/plain",
+          "bom-ref": "pkg:raku/zef:lizmat/SBOM::Raku@0.0.14",
+          "authors": [
+            {
+              "bom-ref": "ElizabethMattijsen",
+              "name": "Elizabeth Mattijsen"
+            }
+          ],
+          "publisher": "zef",
+          "group": "zef:lizmat",
+          "name": "SBOM::Raku",
+          "version": "0.0.14",
+          "description": "Raku specific SBOM functionality",
+          "scope": "required",
+          "licenses": [
+            {
+              "license": {
+                "id": "Artistic-2.0",
+                "acknowledgement": "declared",
+                "url": "https://spdx.org/licenses/Artistic-2.0.json"
+              }
+            }
+          ],
+          "purl": "pkg:raku/zef:lizmat/SBOM::Raku@0.0.14",
+          "externalReferences": [
+            {
+              "url": "https://codeberg.org/lizmat/SBOM-Raku",
+              "type": "distribution"
+            },
+            {
+              "url": "https://raku.land/zef:lizmat/SBOM::Raku?v=0.0.14",
+              "type": "documentation"
+            },
+            {
+              "url": "https://codeberg.org/lizmat/SBOM-Raku/issues",
+              "type": "issue-tracker"
+            },
+            {
+              "url": "https://spdx.org/licenses/Artistic-2.0.json",
+              "type": "license"
+            },
+            {
+              "url": "mailto:liz@raku.rocks",
+              "type": "support"
+            }
+          ],
+          "tags": [
+            "SBOM",
+            "RAKU",
+            "META"
+          ]
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "platform",
+      "bom-ref": "Rakudo",
+      "authors": [
+        {
+          "bom-ref": "RakudoCoreDevelopers",
+          "name": "Rakudo Core Developers"
+        }
+      ],
+      "publisher": "Rakudo Core Developers",
+      "group": "Rakudo Core Developers",
+      "name": "Rakudo",
+      "version": "2026.11",
+      "description": "The Rakudo™ Compiler implementing the Raku® Programming Language",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Artistic-2.0",
+            "acknowledgement": "declared",
+            "url": "https://spdx.org/licenses/Artistic-2.0.json"
+          }
+        }
+      ],
+      "copyright": "© 2006 - 2026 Yet Another Society",
+      "externalReferences": [
+        {
+          "url": "https://github.com/rakudo/rakudo",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/rakudo/rakudo/issues",
+          "type": "issue-tracker"
+        },
+        {
+          "url": "https://github.com/rakudo/rakudo/archive/2026.11.zip",
+          "type": "source-distribution"
+        },
+        {
+          "url": "irc://libera.chat/raku",
+          "type": "chat"
+        }
+      ]
+    },
+    {
+      "type": "platform",
+      "bom-ref": "moar",
+      "authors": [
+        {
+          "bom-ref": "TheMoarVMTeam",
+          "name": "The MoarVM Team"
+        }
+      ],
+      "publisher": "The MoarVM Team",
+      "group": "The MoarVM Team",
+      "name": "Moar",
+      "version": "2026.11",
+      "description": "Short for \"Metamodel On A Runtime\", MoarVM is a modern virtual machine built for the Rakudo compiler and the NQP Compiler Toolchain.",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "id": "Artistic-2.0",
+            "acknowledgement": "declared",
+            "url": "https://spdx.org/licenses/Artistic-2.0.json"
+          }
+        }
+      ],
+      "copyright": "© 2012 - 2026 Jonathan Worthington",
+      "externalReferences": [
+        {
+          "url": "https://github.com/MoarVM/MoarVM",
+          "type": "distribution"
+        },
+        {
+          "url": "https://github.com/MoarVM/MoarVM/issues",
+          "type": "issue-tracker"
+        },
+        {
+          "url": "irc://libera.chat/moarvm",
+          "type": "chat"
+        },
+        {
+          "url": "https://github.com/MoarVM/MoarVM.git/archive/refs/tags/2026.11.zip",
+          "type": "source-distribution"
+        }
+      ]
+    }
+  ],
+  "externalReferences": [
+    {
+      "url": "https://codeberg.org/mastermetalakyiv/kyiv-metal-fence-calc",
+      "type": "distribution"
+    },
+    {
+      "url": "https://raku.land/zef:mastermetalakyiv/Kyiv::Profnastil::SnowCalc?v=1.0.0",
+      "type": "documentation"
+    },
+    {
+      "url": "https://master-metala.kiev.ua/parkan-z-profnastilu/",
+      "type": "issue-tracker"
+    },
+    {
+      "url": "https://spdx.org/licenses/MIT.json",
+      "type": "license"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "Rakudo",
+      "dependsOn": [
+        "moar"
+      ]
+    },
+    {
+      "ref": "pkg:raku/zef:lizmat/SBOM::Raku@0.0.14",
+      "dependsOn": [
+        "Rakudo"
+      ]
+    }
+  ]
+}
